@@ -3,3 +3,6 @@ ipykernel
 google-cloud-bigquery
 google-auth
 python-dotenv
+faker
+pyarrow
+db-dtypes
