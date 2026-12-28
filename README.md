@@ -12,12 +12,12 @@
 ├── parte_2_modelo_bigquery/
 │   ├── docs/
 │   │   ├── er_diagram.png
+│   │   ├── er_diagram.sql
 │   │   └── normalizacion.md
 │   ├── notebooks/
 │   │   ├── 01_setup_bigquery.ipynb
 │   │   ├── 02_generate_data.ipynb
 │   │   └── 03_queries_verification.ipynb
-│   └── ER.sql
 ├── .env.example
 ├── .gitignore
 ├── pyproject.toml
