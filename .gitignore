@@ -1,0 +1,15 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Credenciales
+.env
+credentials/
+
+# Ficheros temporales
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Notas personales
+notas.md
